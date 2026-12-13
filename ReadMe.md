@@ -30,7 +30,7 @@ My background starts with how companies run core operations in ERP systems acros
 | **[ERP & CRM Wholesale Lakehouse](https://github.com/Ahmedin-Jamil/Databricks_Jamil-1)**<br/><sub>Data Warehousing Project</sub> | Integrates multi-source ERP (customers, products) and CRM (orders, line items) wholesale datasets into structured analytical models on Azure Databricks. | `Databricks` `SQL` `PySpark` `Medallion Architecture` |
 | **[Real-Time Stock Market Data Pipeline](https://github.com/Ahmedin-Jamil/real-time-stocks-mds)**<br/><sub>Modern Data Stack</sub> | Automated streaming pipeline ingesting live market quotes via API into Snowflake and transforming raw tables with dbt for Power BI dashboards. | `Kafka` `Airflow` `Snowflake` `dbt` `Power BI` |
 | **Baguio Pet Boarding System**<br/><sub>Capstone · Live Business Adoption</sub> | Online reservation and scheduling web system backed by PostgreSQL, adopted by a local business for live daily operations. | `PostgreSQL` `React` `Express.js` |
-| **AI Student Support Platform**<br/><sub>Internship · OSAS</sub> | Relational Supabase/PostgreSQL schema, CBT/mood tracking workflows, and Hugging Face sentiment routing directing urgent student concerns to university departments. | `PostgreSQL` `Supabase` `Hugging Face` |
+| **AI Student Support Platform**<br/><sub>Internship · OSAS</sub> | AI-integrated student support platform backed by Supabase/PostgreSQL schemas and Hugging Face sentiment routing to direct urgent student inquiries to university departments. | `PostgreSQL` `Supabase` `Hugging Face` |
 
 ---
 
@@ -50,7 +50,7 @@ My background starts with how companies run core operations in ERP systems acros
 **AI & Full Stack Developer Intern** · Office of Student Affairs Services (OSAS), University of the Cordilleras<br/>
 <sub>Oct 2025 – Dec 2025 · Baguio City, Philippines</sub>
 
-- Designed relational database schemas in Supabase (PostgreSQL) supporting confidential student reporting, mood tracking, and CBT tools.
+- Designed relational database schemas in Supabase (PostgreSQL) supporting an AI-integrated university Student Support platform for confidential student inquiries and case tracking.
 - Integrated Hugging Face sentiment and emotion APIs with automated alerts and routing for urgent student inquiries.
 - Analyzed operational bottlenecks and presented workflow improvement recommendations to department leadership.
 - Awarded a **Certificate of Appreciation** for project contributions.
