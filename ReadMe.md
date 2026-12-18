@@ -1,36 +1,31 @@
-<img alt="Jamil Alamin Ahmedin | BI &amp; Data Analyst, ERP Systems (SAP), Applied AI" src="./assets/header.svg" width="100%" />
+<img alt="Jamil Alamin Ahmedin | Junior Software &amp; Business Systems Developer" src="./assets/header.svg" width="100%" />
 
 <p align="left">
   <a href="https://linkedin.com/in/jamil-alamin-ahmedin"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="mailto:jamil.al.amin1100@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.datacamp.com/certificate/DEA0019372604408"><strong>DataCamp Certified Associate Data Engineer</strong></a>
+  <a href="https://app.powerbi.com/view?r=eyJrIjoiZTVlNGM5NGItMWEwNS00OTIyLWE5YzAtODE4MjRiZGJiMjJiIiwidCI6ImE1MTVlN2M0LThjZjctNGY5Ny1iMjNiLTk2NDkxNjQ1ZjdmMCIsImMiOjEwfQ%3D%3D&pageName=d4a6a347acce1b28d049"><strong>Live ERP Finance Control Tower (Power BI)</strong></a>
 </p>
 
 ---
 
 ### About
 
-I am an Information Technology graduate (**BSIT, Major in Enterprise Resource Planning**, University of the Cordilleras) and a **DataCamp Certified Associate Data Engineer** based in Jeddah, Saudi Arabia.
+I am an Information Technology graduate (**B.S. in Information Technology, Enterprise Resource Planning Track**, University of the Cordilleras) based in Jeddah, Saudi Arabia.
 
-My background starts with how companies run core operations in ERP systems across sales, procurement, and finance. From there, I work across the data layer: relational databases, cloud data warehousing, Business Intelligence, and practical AI integration.
+My background starts with how companies run core operations across sales, reservations, procurement, inventory, and finance. From there, I work across the application and data layer: web and backend development (**Python, JavaScript, React, Node.js/Express**), relational databases (**SQL, PostgreSQL**), Business Intelligence (**Power BI**), and applied AI integration.
 
-- **Core Focus:** SQL (PostgreSQL), Power BI, Excel modeling, and Supply Chain / Retail KPI analytics
-- **Enterprise Foundation:** SAP S/4HANA concepts, SAP Fiori, SAP Analytics Cloud, and P2P / O2C / R2R lifecycles
-- **Data Architecture:** Medallion Lakehouse (Bronze / Silver / Gold), Azure Data Factory, Databricks, Snowflake, and dbt
-- **Applied AI:** Practical NLP and LLM workflow routing (Hugging Face, Gemini API) grounded in structured relational databases
+I focus on building reliable business applications, clean reporting models, and grounded AI workflows that streamline daily operations and strengthen financial controls.
 
 ---
 
 ### Selected Projects
 
-| Project | Overview | Stack |
+| Project | Problem Solved & Overview | Stack |
 | :-- | :-- | :-- |
-| **[Gulf Industrial Supply — ERP P2P & Finance Control](https://github.com/Ahmedin-Jamil/gulf-erp-p2p-finance-control)**<br/><sub>PostgreSQL Medallion DW & Power BI `.pbip` · [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZTVlNGM5NGItMWEwNS00OTIyLWE5YzAtODE4MjRiZGJiMjJiIiwidCI6ImE1MTVlN2M0LThjZjctNGY5Ny1iMjNiLTk2NDkxNjQ1ZjdmMCIsImMiOjEwfQ%3D%3D&pageName=d4a6a347acce1b28d049)</sub> | Audits 5,539 dirty B2B Procure-to-Pay records across Bronze/Silver/Gold PostgreSQL layers (`7 / 7` automated SQL checks `PASS`), uncovering `3.62M SAR` in 3-Way Match risk and `6.88M SAR` open payables with Role-Playing Dates (`USERELATIONSHIP`) and Git-tracked TMDL. | `PostgreSQL` `Power BI (.pbip)` `DAX` `Kimball Star Schema` `Python` |
-| **[Azure E-Commerce Data Lakehouse](https://github.com/Ahmedin-Jamil/Azure-EcommerceProject)**<br/><sub>End-to-End Cloud Pipeline</sub> | Medallion Architecture (`Bronze -> Silver -> Gold`) built on the Olist e-commerce dataset, transforming raw transactional data into analytics-ready tables for BI reporting. | `Azure Data Factory` `ADLS Gen2` `Databricks` `Synapse` `Power BI` |
-| **[ERP & CRM Wholesale Lakehouse](https://github.com/Ahmedin-Jamil/Databricks_Jamil-1)**<br/><sub>Data Warehousing Project</sub> | Integrates multi-source ERP (customers, products) and CRM (orders, line items) wholesale datasets into structured analytical models on Azure Databricks. | `Databricks` `SQL` `PySpark` `Medallion Architecture` |
-| **[Real-Time Stock Market Data Pipeline](https://github.com/Ahmedin-Jamil/real-time-stocks-mds)**<br/><sub>Modern Data Stack</sub> | Automated streaming pipeline ingesting live market quotes via API into Snowflake and transforming raw tables with dbt for Power BI dashboards. | `Kafka` `Airflow` `Snowflake` `dbt` `Power BI` |
-| **Baguio Pet Boarding System**<br/><sub>Capstone · Live Business Adoption</sub> | Online reservation and scheduling web system backed by PostgreSQL, adopted by a local business for live daily operations. | `PostgreSQL` `React` `Express.js` |
-| **AI Student Support Platform**<br/><sub>Internship · OSAS</sub> | AI-integrated student support platform backed by Supabase/PostgreSQL schemas and Hugging Face sentiment routing to direct urgent student inquiries to university departments. | `PostgreSQL` `Supabase` `Hugging Face` |
+| **[ERP Procure-to-Pay (P2P) & Finance Control System](https://github.com/Ahmedin-Jamil/gulf-erp-p2p-finance-control)**<br/><sub>PostgreSQL Medallion DW & Power BI `.pbip` · [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZTVlNGM5NGItMWEwNS00OTIyLWE5YzAtODE4MjRiZGJiMjJiIiwidCI6ImE1MTVlN2M0LThjZjctNGY5Ny1iMjNiLTk2NDkxNjQ1ZjdmMCIsImMiOjEwfQ%3D%3D&pageName=d4a6a347acce1b28d049)</sub> | Demonstrates how organizations prevent cash leakage across purchasing, warehousing, and accounting by catching unapproved POs, short deliveries, price overcharges, and duplicate vendor invoices before payment release (`7 / 7` automated SQL checks across 5,539 simulated ERP records). | `PostgreSQL` `Python` `Power BI (.pbip)` `DAX` |
+| **Baguio Pet Boarding System**<br/><sub>Capstone · Live Business Adoption (Signed Certificate of Acceptance)</sub> | Replaced fragmented social-media messages, Google Forms, and paper agreements with a unified web reservation platform for Daycare, Overnight, and Grooming services (multi-step booking, digital agreements, email alerts, support chatbot, admin dashboard; `6.54 / 7.00` USE usability score). | `React.js` `Node.js` `Express.js` `PostgreSQL` |
+| **AI Student Support Platform**<br/><sub>Internship · Office of Student Affairs Services (OSAS)</sub> | Replaced manual inquiry sorting with a structured student support platform on Supabase/PostgreSQL and Hugging Face urgency detection so critical student concerns alert staff immediately instead of sitting in a general inbox. | `PostgreSQL` `Supabase` `Hugging Face` `REST APIs` |
+| **Real-Time AI Workflow & Inquiry Service**<br/><sub>Private Repository</sub> | Automated voice and inquiry-handling service preventing missed customer requests during peak or after-hours periods, separating FastAPI domain validation from a low-latency Rust streaming gateway, PostgreSQL RLS, and strict read/scope guardrails. | `Python (FastAPI)` `Rust` `Gemini API` `PostgreSQL` `Next.js` |
 
 ---
 
@@ -38,10 +33,10 @@ My background starts with how companies run core operations in ERP systems acros
 
 | Domain | Tools & Technologies |
 | :-- | :-- |
-| **BI, Databases & Analytics** | SQL, PostgreSQL, Power BI, Excel Modeling, Supabase |
-| **Enterprise Systems (ERP)** | SAP S/4HANA, SAP Fiori, SAP Analytics Cloud, SAP ABAP, P2P / O2C / R2R |
-| **Data Warehousing & Cloud** | Azure Data Factory, ADLS Gen2, Databricks, Azure Synapse, Snowflake, dbt, Kafka, Airflow |
-| **Applied AI & Development** | Hugging Face, Google Gemini API, Python, JavaScript, React, Docker, Git |
+| **Backend & Web Development** | Python (FastAPI), JavaScript (React.js, Next.js, Node.js, Express.js), REST APIs, Rust, Git |
+| **Databases & Analytics** | SQL, PostgreSQL, Supabase, Database Design, Microsoft Power BI (DAX, Power Query), Excel |
+| **Enterprise Systems (ERP)** | Enterprise Resource Planning (ERP), SAP ERP (S/4HANA Concepts, Fiori, SAP Analytics Cloud), Odoo, P2P / O2C / R2R |
+| **Applied AI & Quality** | Google Gemini API, Hugging Face APIs, Grounded AI Guardrails, Automated Testing, Docker |
 
 ---
 
@@ -50,32 +45,29 @@ My background starts with how companies run core operations in ERP systems acros
 **AI & Full Stack Developer Intern** · Office of Student Affairs Services (OSAS), University of the Cordilleras<br/>
 <sub>Oct 2025 – Dec 2025 · Baguio City, Philippines</sub>
 
-- Designed relational database schemas in Supabase (PostgreSQL) supporting an AI-integrated university Student Support platform for confidential student inquiries and case tracking.
-- Integrated Hugging Face sentiment and emotion APIs with automated alerts and routing for urgent student inquiries.
-- Analyzed operational bottlenecks and presented workflow improvement recommendations to department leadership.
-- Awarded a **Certificate of Appreciation** for project contributions.
+- Built an internal Student Support web platform backed by Supabase (PostgreSQL) to replace scattered manual intake with centralized inquiry and case tracking.
+- Integrated Hugging Face APIs to detect urgent student concerns and trigger instant staff alerts, preventing critical cases from sitting unnoticed in a general inbox.
+- Analyzed daily intake bottlenecks and delivered workflow improvements that reduced manual sorting effort; awarded a **Certificate of Appreciation**.
 
 **IT Support Volunteer** · Student-Course-Teacher Evaluation, University of the Cordilleras<br/>
 <sub>Nov 2025 · Baguio City, Philippines</sub>
 
-- Provided technical support and troubleshooting during university-wide evaluation data collection across academic faculties.
+- Resolved frontline workstation and application issues across academic faculties during live university-wide evaluations, keeping data collection running smoothly.
 
 ---
 
-### Education & Credentials
+### Education & Training
 
-**B.S. in Information Technology · Major in Enterprise Resource Planning (ERP)**<br/>
+**B.S. in Information Technology · Enterprise Resource Planning (ERP) Track**<br/>
 University of the Cordilleras · Graduated December 2025<br/>
-<sub>Coursework: SAP Configuration (Fiori, ABAP), Enterprise Business Processes (P2P, O2C, R2R), Information Management, Data Mining, Statistical Design & Analysis</sub>
+<sub>Coursework: Enterprise Business Processes (P2P, O2C, R2R), SAP Configuration (Fiori, ABAP), Relational Database Systems (SQL), Web Application Development, Object-Oriented Programming, Systems Integration</sub>
 
-**Exam-Verified Certification**
-- **[Associate Data Engineer](https://www.datacamp.com/certificate/DEA0019372604408)** · DataCamp *(Sep 2026)*
-
-**Professional Training & Workshops**
+**Training & Achievements**
+- **[Associate Data Engineer in SQL](https://www.datacamp.com/completed/statement-of-accomplishment/track/38d09c8bec7ccf8341dde674ccc35ccfed0ba263)** · DataCamp *(Aug 2026)*
 - **Building a Modern Data Warehouse Bootcamp** · Udemy *(Apr 2026)*
-- **SAP Analytics Cloud Enablement Session** · SAP Southeast Asia & ASEAN Foundation *(May 2025)*
-- **Managing Clean Core for SAP S/4HANA Cloud** · SAP Learning Hub *(Sep 2024)*
+- **Complete Guide to Power BI for Data Analysts** · LinkedIn *(Nov 2025)*
+- **SAP S/4HANA Sales & SAP Analytics Cloud** · SAP Learning *(2024–2025)*
 
 ---
 
-Open to opportunities and collaboration in **BI, Enterprise Data, Supply Chain Analytics, and Applied AI**. Connect on [LinkedIn](https://linkedin.com/in/jamil-alamin-ahmedin) or via [email](mailto:jamil.al.amin1100@gmail.com).
+Open to opportunities in **Software & Business Systems Development, ERP (SAP / Odoo), Business Intelligence, and Applied AI**. Connect on [LinkedIn](https://linkedin.com/in/jamil-alamin-ahmedin) or via [email](mailto:jamil.al.amin1100@gmail.com).
